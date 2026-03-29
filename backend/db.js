@@ -9,7 +9,8 @@ let idCounter = 1;
 
 const pool = new Pool({
     connectionString: process.env.DATABASE_URL,
-    connectionTimeoutMillis: 3000 // fail fast if db is unavailable
+    ssl: { rejectUnauthorized: false },
+    connectionTimeoutMillis: 5000 // fail fast if db is unavailable
 });
 
 // A wrapper that falls back to in-memory JSON storage if Postgres fails
