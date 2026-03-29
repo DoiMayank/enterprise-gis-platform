@@ -1,0 +1,14 @@
+@import "tailwindcss";
+
+body {
+  margin: 0;
+  background-color: #f8fafc;
+  font-family: 'Inter', -apple-system, blinkmacsystemfont, sans-serif;
+  overflow: hidden;
+}
+
+.leaflet-container {
+  height: calc(100vh - 73px);
+  width: 100%;
+  z-index: 0;
+}
