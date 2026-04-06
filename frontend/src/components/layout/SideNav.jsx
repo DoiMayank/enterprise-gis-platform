@@ -4,7 +4,7 @@ import { Map, Layers, BarChart3, Settings, Compass, Menu, LogOut } from 'lucide-
 import { AuthContext } from '../../context/AuthContext';
 
 export default function SideNav({ onOpenSettings }) {
-  const [isCollapsed, setIsCollapsed] = useState(false);
+  const [isCollapsed, setIsCollapsed] = useState(true);
   const { logout } = useContext(AuthContext);
 
   const navItems = [

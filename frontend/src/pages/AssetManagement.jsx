@@ -259,12 +259,6 @@ export default function AssetManagement() {
                     >
                         {is3D ? 'View 2D Map' : 'View 3D ArcGIS Globe'}
                     </button>
-
-                    <label className="flex items-center space-x-2 bg-emerald-600 text-white px-3 py-1.5 rounded-md hover:bg-emerald-500 cursor-pointer shadow-sm transition text-sm font-medium">
-                        <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-8l-4-4m0 0L8 8m4-4v12"></path></svg>
-                        <span>Bulk Excel Upload</span>
-                        <input type="file" accept=".xlsx, .csv" className="hidden" onChange={handleExcelUpload} />
-                    </label>
                 </div>
             </header>
 
@@ -283,6 +277,16 @@ export default function AssetManagement() {
                             <p className="text-xs text-slate-500 italic">Tip: Click anywhere on the map to automatically pick coordinates.</p>
                             <button type="submit" className="w-full bg-slate-800 text-white text-sm font-medium py-2 rounded hover:bg-slate-700 transition">Save Asset</button>
                         </form>
+                    </div>
+
+                    <div className="p-4 border-b border-slate-100 bg-slate-50">
+                        <h3 className="font-bold text-slate-800 text-sm mb-3">Bulk Upload Assets</h3>
+                        <label className="w-full flex justify-center items-center space-x-2 bg-emerald-600 text-white text-sm font-medium py-2 rounded shadow hover:bg-emerald-500 cursor-pointer transition">
+                            <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-8l-4-4m0 0L8 8m4-4v12"></path></svg>
+                            <span>Upload Excel/CSV File</span>
+                            <input type="file" accept=".xlsx, .csv" className="hidden" onChange={handleExcelUpload} />
+                        </label>
+                        <p className="text-xs text-slate-500 mt-2 text-center">Requires Lat/Lon or Latitude/Longitude columns.</p>
                     </div>
 
                     <div className="p-4 flex-1 overflow-y-auto hidden-scrollbar">
